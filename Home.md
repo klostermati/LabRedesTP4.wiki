@@ -1,0 +1,2 @@
+Welcome to the LabRedesTP4 wiki!
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fcreating-an-editorial-calendar&psig=AOvVaw1cirYJ1SCgSlcHIsJMDXYM&ust=1588627480379000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLirqNfQmOkCFQAAAAAdAAAAABAM)
